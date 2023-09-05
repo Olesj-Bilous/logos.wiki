@@ -56,6 +56,8 @@ We derive the way $v$ looks to us, from:
 - the way the vectors of basis $\mathbf a$ look to us
 - the way $v$ looks from basis $\mathbf a$.
 
+We may call this a coordinate transformation.
+
 We could also have written our expression as follows:
 
 ```math
@@ -96,7 +98,7 @@ Taking advantage of the new notation and the presumed invertibility of $A$, we m
 Av = v' = v_{A^{-1}}
 ```
 
-Clearly, substituting $\mathbf a$ for $\mathbf e$ is equivalent to coordinate transforming from $\mathbf e$ to ${\mathbf a}^{-1} = f(A^{-1})$.
+Clearly, substituting $\mathbf a$ for $\mathbf e$ is equivalent to transforming coordinates from $\mathbf e$ to ${\mathbf a}^{-1} = f(A^{-1})$.
 
 How we interpret $Av$ depends on the invertibility of $A$ and the basis we choose for the resultant column vector. Only if that basis is ${\mathbf a}^{-1}$, which implies $A$ is invertible, can we consider it a coordinate transformation.
 
@@ -108,5 +110,5 @@ We can take our scheme a step further:
 v_B = B^{-1}v = B^{-1}A v_A
 ```
 
-This allows us to coordinate transform vectors between arbitrary bases, given the representation of these bases with respect to the unit basis.
+This allows us to transform the coordinates of vectors between arbitrary bases, given the representation of these bases with respect to the unit basis.
 
