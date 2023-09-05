@@ -32,7 +32,7 @@ which are taken to mean:
 
 where ${\mathbf e}$ is taken to be the unit basis, and $A$ is rewritten as an ordered set of vectors ${\mathbf a} = (a\_i)\_i$ represented with respect to ${\mathbf e}$: $A = {\mathbf a}\_{\mathbf e} = ( A^{*i} = a_{i, \mathbf e} )\_i$, where $A^{*i}$ is the $i^{th}$ column vector of $A$.
 
-We denote by $v_{\mathbf s}$ the column vector consisting of the coordinates of vector $v$ with respect to any basis ${\mathbf s}$.
+We denote by $u_{\mathbf m}$ the column vector consisting of the coordinates of any vector $u$ with respect to any basis ${\mathbf m}$.
 
 However, the meaning of the product formula above is not immediately evident. We transform a vector with respect to an invariant basis, yet how are we to motivate or interpret the structure of this operation?
 
