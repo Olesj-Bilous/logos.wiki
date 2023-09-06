@@ -72,7 +72,9 @@ This approach allows us to re-interpret the initial product formula in a more in
 {\mathbf a}_{\mathbf e}v_{\mathbf e} = v'_{\mathbf e}
 ```
 
-We transform $v$ to $v'$ by substituting basis ${\mathbf a}$ for the unit basis $\mathbf e$ when evaluating $v_{\mathbf e}$. We may consider $A$ as the transformation by substitution from $\mathbf e$ to $\mathbf a$.
+We transform $v$ to $v'$ by substituting basis ${\mathbf a}$ for the unit basis $\mathbf e$ when evaluating $v_{\mathbf e}$. Regardless of the substitution, we observe the transformation invariantly from basis $\mathbf e$. 
+
+We may consider $A$ as the transformation by substitution of $\mathbf a$ for $\mathbf e$. Note that we are not transforming from $\mathbf e$ to $\mathbf a$, but from $v$ to $v'$. Regardless of the substitution, we observe the transformation invariantly from basis $\mathbf e$. 
 
 Adopting an enhanced notation where $v_M$ is taken to be $v_{f(M)}$, and $M\_N$ to be ${f(M)}\_{f(N)}$, with $f(M) = {\mathbf m}$ such that $M = {\mathbf m}_{\mathbf e}$ for any $M$, $N$, ommitting $I$ subscripts for brevity, we may also easily obtain the following:
 
