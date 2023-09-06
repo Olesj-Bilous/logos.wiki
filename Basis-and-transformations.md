@@ -104,7 +104,7 @@ Clearly, substituting $\mathbf a$ for $\mathbf e$ is equivalent to transforming 
 
 How we interpret $Av$ depends on the invertibility of $A$ and the basis we choose for the resultant column vector. Only if that basis is ${\mathbf a}^{-1}$, which implies $A$ is invertible, can we consider it a coordinate transformation.
 
-Note that *only* coordinate transformations preserve the identity of the represented vector.
+Note that *only* coordinate transformations preserve the identity of the represented vector (except if we trivially substitute a basis for itself by means of the identity matrix).
 
 We can take our scheme a step further:
 
