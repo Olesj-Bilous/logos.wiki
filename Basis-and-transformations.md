@@ -56,7 +56,7 @@ We derive the way $v$ looks to us, from:
 - the way the vectors of basis $\mathbf a$ look to us
 - the way $v$ looks from basis $\mathbf a$.
 
-We may call this a coordinate transformation.
+A change of bases is applied to a column vector by means of a coordinate transformation matrix.
 
 We could also have written our expression as follows:
 
