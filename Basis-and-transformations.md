@@ -1,4 +1,4 @@
-For years I didn't understand the reasons behind the definition of matrix multiplication. It seemed awkward and arbitrary.
+At first the definition of matrix multiplication seemed awkward and arbitrary.
 
 Now I can see that it is simple and purposeful, and I believe I can share this insight with you shortly.
 
