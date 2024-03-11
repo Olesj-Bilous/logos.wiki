@@ -47,3 +47,10 @@ Where $\mu_{i}(t) = g_{i+1}(z)$ set $\xi=c+(x-c)z$ to conclude
 $$f=P_n+R_n.$$
 
 ___
+This may easily be extended for $f$ differentiable over $I = [c,x]$ where $c - x = \mathbf v \in\mathbb R^n$.
+
+$$g_i(t) = f(c + t\mathbf v)$$
+$$g_i'(t) = \nabla g_{i+1}(t) \cdot \mathbf v$$
+
+Something something
+___
